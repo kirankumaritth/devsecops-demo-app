@@ -2,4 +2,7 @@ venv/
 __pycache__/
 *.pyc
 .env
-.env.example
+.env.*
+*.pem
+*.key
+gitleaks-report.json
